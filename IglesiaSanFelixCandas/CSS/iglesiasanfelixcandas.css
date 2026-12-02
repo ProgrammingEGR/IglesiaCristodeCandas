@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #2ec7a4;
+    text-align: center;
+}
+
+.galeria{
+    max-width: 700px;
+    margin: auto;
+}
+
+.visor{
+    position: relative;
+}
+
+#principal{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.miniaturas{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.miniaturas img{
+    width: calc(25% - 7.5px);
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 5px;
+    opacity: 0.6;
+    transition: 0.3;
+}
+
+.miniaturas img:hover{
+    opacity: 1;
+}
+
+button{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #aabfb0;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.anterior{
+    left: 10px;
+}
+
+.siguiente{
+    right: 10px;
+}
